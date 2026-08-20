@@ -1,0 +1,18 @@
+server:
+  port: 8889
+
+ai:
+  # DeepSeek default. Other OpenAI-compatible providers only require config changes.
+  base-url: xxx
+  api-key: ${AI_API_KEY:xxx}
+  model: gpt-3.5-turbo
+
+spring:
+  application:
+    name: ai-copywriter
+  main:
+    web-application-type: servlet
+
+logging:
+  level:
+    com.javatoai.copywriter: INFO

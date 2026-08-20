@@ -3,9 +3,10 @@
 Java 程序员转型 AI 的实战系列：
 ## 已完成
 
-| # | 项目 | 代码 |
-|---|------|------|
-| 1 | AI 对话聊天窗 | [`projects/01-ai-chat`](projects/01-ai-chat) |
+| # | 项目       | 代码                                                       |
+|---|----------|----------------------------------------------------------|
+| 1 | AI 对话聊天窗 | [`projects/01-ai-chat`](projects/01-ai-chat)             |
+| 2 | AI 文案生成器 | [`projects/02-ai-copywriter`](projects/02-ai-copywriter) |
 
 ## #1 本地启动
 
@@ -35,3 +36,15 @@ mvn spring-boot:run
 端口 `8888`。打开 http://localhost:8888/（页面在 `backend/src/main/resources/static/`，勿单独起前端）。
 
 自检：http://localhost:8888/api/health
+
+## #2 本地启动
+
+```bash
+export AI_API_KEY=sk-your-key
+cd projects/02-ai-copywriter/backend
+mvn spring-boot:run
+```
+
+端口 `8889`。打开 http://localhost:8889/
+
+支持朋友圈、小红书、公众号三个平台及专业、轻松、种草、故事四种文案风格。模型厂商配置方式与 #1 相同。
